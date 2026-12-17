@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/Ghalwash/Desktop/credit-risk-prediction/mlruns/1/models/m-d2f5412d2431437bb093ba290e2d4766/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-d2f5412d2431437bb093ba290e2d4766
+model_size_bytes: 89527044
+model_uuid: m-d2f5412d2431437bb093ba290e2d4766
+prompts: null
+run_id: fe580843987340138f7e46d83c68c1b6
+utc_time_created: '2026-12-11 17:53:50.379431'
